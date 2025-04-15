@@ -1,5 +1,3 @@
-# AWS CDK Cheatsheet (Python Edition)
-
 Unfortunately, the refrence guide for AWS CDK for python is very poorly organized and loaded with difficult-to-read examples and construct parameter descriptions. Here I include a reference guide for constructs, patterns, and code used across `ml-inference-pipeline-aws`. Tailored for Serverless + ML apps using CDK in Python.
 
 This document provides syntax examples and explanations for common AWS CDK constructs in Python, particularly focused on building serverless architectures with Lambda, Aurora Serverless, API Gateway, and SSM.
